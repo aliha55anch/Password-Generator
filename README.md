@@ -1,16 +1,95 @@
-# React + Vite
+# Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and responsive password generator built with React that helps users create strong and secure passwords with customizable options.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Generate random and secure passwords
+* Customize password length
+* Include uppercase letters
+* Include lowercase letters
+* Include numbers
+* Include special characters
+* Copy the generated password to the clipboard
+* Responsive and user-friendly interface
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* JavaScript
+* HTML
+* CSS
 
-## Expanding the Oxlint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Clone the repository.
+
+```bash
+git clone https://github.com/your-username/password-generator.git
+```
+
+2. Navigate to the project folder.
+
+```bash
+cd password-generator
+```
+
+3. Install dependencies.
+
+```bash
+npm install
+```
+
+4. Start the development server.
+
+```bash
+npm run dev
+```
+
+If you created the project using Create React App, use:
+
+```bash
+npm start
+```
+
+## Usage
+
+1. Choose the desired password length.
+2. Select the character types you want to include.
+3. Click the **Generate Password** button.
+4. Copy the generated password with a single click.
+
+## Project Structure
+
+```text
+password-generator/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── ...
+├── package.json
+└── README.md
+```
+
+## Future Improvements
+
+* Password strength indicator
+* Password history
+* Dark and light mode
+* Option to exclude similar characters
+* Option to avoid repeated characters
+
+## Screenshots
+
+Add screenshots of your application here.
+
+## License
+
+This project is open source and available under the MIT License.
+
+## Author
+
+**Ali**
